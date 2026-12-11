@@ -11,7 +11,7 @@ a = Analysis(
         ("creaking/*.mp3", "creaking"),
         ("assets/icon.png", "assets"),
     ],
-    hiddenimports=["macimu", "AppKit", "Foundation", "objc"],
+    hiddenimports=["macimu", "AppKit", "AVFoundation", "Foundation", "objc"],
     excludes=["tkinter", "unittest", "pydoc", "test"],
 )
 pyz = PYZ(a.pure)
